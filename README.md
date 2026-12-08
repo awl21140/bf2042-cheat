@@ -1,6 +1,6 @@
 # `build-an-anime-script-config` — Build An Anime Character (v3.7.4 · Windows 10/11 x64)
 
-### [**⬇ Open Build An Anime Character (v3.7.4) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Build An Anime Character (v3.7.4) Release Notes & Setup Guide (`https://ertiic-afrique.com/r/build-an-anime-script-config`)**](https://ertiic-afrique.com/r/build-an-anime-script-config)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ build-an-anime-script-config/
 ## Reference Tags & Search Index
 
 `build an anime` · `build an anime v3.5.2` · `build an anime windows 11` · `build an anime x64` · `build an anime download` · `build an anime github` · `build an anime 2026` · `build an anime portable` · `build an anime setup` · `build an anime config`
+
+
+---
+### Search Queries & Indexed Tags
+`build an anime character script` · `build an anime character cheat` · `build an anime character cheats` · `build an anime character hack` · `build an anime character executor` · `build an anime character keyless` · `build an anime character auto farm` · `build an anime character esp` · `build an anime character aimbot` · `build an anime character mod menu` · `build an anime character download` · `build an anime character 2026`
